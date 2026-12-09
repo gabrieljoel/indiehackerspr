@@ -31,3 +31,4 @@
 <link rel="alternate" type="application/rss+xml" title="Blog de {{ site.Title }}" href="{{ .Permalink }}">
 {{- end }}{{ end }}
 {{ partial "schema.html" . }}
+{{ partial "gtm.html" (dict "where" "head") }}

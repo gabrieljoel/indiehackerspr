@@ -11,6 +11,8 @@ copyright = 'Licencia Creative Commons Atribución-CompartirIgual 3.0'
   slackMembers = 521
   # Typed into ChatGPT, Claude, Perplexity or Google AI Mode by the footer's "Pregúntale a tu IA" keys.
   preguntaIA = '¿Qué es Indie Hackers Puerto Rico (indiehackerspr.com)? Quién la fundó, qué hacen en el Mastermind de los viernes y cómo me uno a la comunidad en Slack.'
+  # Google Tag Manager container; GA4 is configured inside it. Loads only in production builds.
+  googleTagManager = 'GTM-W5RLX8PP'
   description = 'El hogar de los emprendedores independientes en Puerto Rico. Un Mastermind online cada viernes y una comunidad en Slack para quienes trabajan remoto, son freelancers o trabajan solos.'
   [params.links]
     slack = 'https://inviter.co/indie-hackers-pr'
